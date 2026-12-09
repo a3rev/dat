@@ -74,23 +74,23 @@ if (function_exists('register_block_pattern')) {
 
                 <!-- wp:woocommerce/product-details {"align":"wide"} /-->
 
-                <!-- wp:woocommerce/related-products {"align":"wide"} -->
-                <div class="wp-block-woocommerce-related-products alignwide"><!-- wp:query {"queryId":0,"query":{"perPage":5,"pages":0,"offset":0,"postType":"product","order":"asc","orderBy":"title","author":"","search":"","exclude":[],"sticky":"","inherit":false},"displayLayout":{"type":"flex","columns":4},"namespace":"woocommerce/related-products","lock":{"remove":true,"move":true}} -->
-                <div class="wp-block-query"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"20px"}}}} -->
+                <!-- wp:woocommerce/product-collection {"align":"wide","queryId":0,"query":{"perPage":5,"pages":1,"offset":0,"postType":"product","order":"asc","orderBy":"title","search":"","exclude":[],"inherit":false,"taxQuery":{},"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[],"filterable":false,"relatedBy":{"categories":true,"tags":true}},"tagName":"div","displayLayout":{"type":"flex","columns":4,"shrinkColumns":false},"dimensions":{"widthType":"fill"},"collection":"woocommerce/product-collection/related","hideControls":["inherit"],"queryContextIncludes":["collection"]} -->
+                <div class="wp-block-woocommerce-product-collection alignwide"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"20px"}}}} -->
                 <h2 class="wp-block-heading" style="margin-bottom:20px">Related products</h2>
                 <!-- /wp:heading -->
 
-                <!-- wp:post-template {"__woocommerceNamespace":"woocommerce/product-query/product-template"} -->
-                <!-- wp:woocommerce/product-image {"isDescendentOfQueryLoop":true} /-->
+                <!-- wp:woocommerce/product-template -->
+                <!-- wp:woocommerce/product-image {"showSaleBadge":false,"imageSizing":"thumbnail"} -->
+                <!-- wp:woocommerce/product-sale-badge {"align":"right"} /-->
+                <!-- /wp:woocommerce/product-image -->
 
-                <!-- wp:post-title {"textAlign":"center","level":3,"isLink":true,"style":{"spacing":{"margin":{"bottom":"0px"}}},"fontSize":"medium","__woocommerceNamespace":"woocommerce/product-query/product-title"} /-->
+                <!-- wp:post-title {"textAlign":"center","level":3,"isLink":true,"style":{"spacing":{"margin":{"bottom":"0px"}}},"fontSize":"medium","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->
 
-                <!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"textAlign":"center","style":{"spacing":{"margin":{"bottom":"1rem"}}}} /-->
+                <!-- wp:woocommerce/product-price {"textAlign":"center","style":{"spacing":{"margin":{"bottom":"1rem"}}}} /-->
 
-                <!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"textAlign":"center","style":{"spacing":{"margin":{"bottom":"0rem"}}}} /-->
-                <!-- /wp:post-template --></div>
-                <!-- /wp:query --></div>
-                <!-- /wp:woocommerce/related-products -->
+                <!-- wp:woocommerce/product-button {"textAlign":"center","style":{"spacing":{"margin":{"bottom":"0rem"}}}} /-->
+                <!-- /wp:woocommerce/product-template --></div>
+                <!-- /wp:woocommerce/product-collection -->
 
                 <!-- wp:spacer {"height":"30px"} -->
                 <div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
