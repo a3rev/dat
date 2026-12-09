@@ -1,5 +1,10 @@
 *** Dat Theme Changelog ***
 
+= 1.9.8 - 2026/12/09 =
+* This release fixes the Related Products block showing as missing when the single product template is opened in the Site Editor
+* Fix - The single product template (and its WooCommerce pattern) used WooCommerce's legacy Related Products block. WooCommerce only registers that block in the editor after the template has loaded, so the Site Editor showed it as missing. The template now uses a Product Collection block set to Related Products, the same block WooCommerce's own single product template uses. The front end is unchanged: same heading, 4 columns, up to 5 related products, same image, title, price and button styling
+* Dev note - A site that has saved its own copy of the single product template keeps the old block until that copy is updated or reset to the theme version (Site Editor > Templates > Single Product)
+
 = 1.9.7 - 2026/10/01 =
 * This release makes submenus collapsible in every DAT mobile menu, including DAT's own header
 * New - Submenus start collapsed in WordPress's standard mobile menu too (DAT's default header, and any Navigation block using the default overlay), not only in custom overlays; tap the caret to expand below the parent, tap again to collapse
