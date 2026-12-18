@@ -357,7 +357,7 @@ class Theme_Hook
 
         $username = sanitize_user( wp_unslash( isset( $_POST['username'] ) ? $_POST['username'] : '' ) );
         $password = isset( $_POST['password'] ) ? $_POST['password'] : '';
-        $remember = ! empty( $_POST['remember'] );
+        $remember = isset( $_POST['remember'] ) && 'true' === $_POST['remember'];
 
         $creds = array(
             'user_login' => $username,
